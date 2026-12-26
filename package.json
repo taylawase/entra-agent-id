@@ -1,0 +1,9 @@
+{
+  "name": "entra-agent-id-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace TypeScript configuration matrix helper for entra-agent-id",
+  "dependencies": {
+    "entra-agent-config-resolver": "1.1.1"
+  }
+}
