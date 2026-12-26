@@ -1,8 +1,6 @@
 # entra-agent-id
 
-Workspace TypeScript configuration matrix helper for the entra-agent-id skill.
-
-Install:
+Provision Entra Agent Identity Blueprints and agent identities via Microsoft Graph, plus OAuth token config.
 
 ```bash
 npx skills add taylawase/entra-agent-id
